@@ -1,0 +1,13 @@
+paddleocr 
+manga-ocr 
+# google-generativeai
+google-genai
+openai
+pillow 
+opencv-python==4.10.0.84
+numpy
+paddlepaddle-gpu -f https://www.paddlepaddle.org.cn/whl/linux/mkl/avx/stable.html
+sentencepiece
+transformers
+
+# apt install fonts-nanum
